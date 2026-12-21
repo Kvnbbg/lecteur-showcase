@@ -1,5 +1,7 @@
 # Lecteur — Showcase
 
+[Project map](PROJECT_MAP.md): entry points, change boundaries, interactions and checks.
+
 ## First contribution
 
 [Start with the mobile reading-position check](https://github.com/Kvnbbg/lecteur-showcase/issues/2). You can contribute a result or improve these instructions without access to the private reader source. Use text you can share. [How these projects review contributions](https://github.com/Kvnbbg/kvnbbg/blob/main/CONTRIBUTING.md).
