@@ -6,6 +6,14 @@ A public showcase for **Lecteur**, a reading and study experience for long-form 
 
 > This repository is documentation only. It contains no Lecteur source code, no credentials or secrets, and no personal data. The product itself remains private.
 
+**Status:** public documentation for a live product. The dated checks below are a snapshot, not an automated release or browser-store status.
+
+## Feedback and collaboration
+
+If something is hard to use, open an issue with the browser and device, the steps you took, and what you expected. For a reading bug, use a short public-domain or made-up sample. Please do not attach private documents. This repository accepts documentation and accessibility feedback; it does not contain the product source.
+
+[Browse related projects on the Kvnbbg profile](https://github.com/Kvnbbg).
+
 ## The problem
 
 Reading and studying a long document in another language is harder than it should be:
