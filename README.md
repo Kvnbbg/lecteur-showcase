@@ -46,6 +46,12 @@ This showcase intentionally describes the experience at product level only. Impl
 5. Move between pages, try scroll mode, and set a bookmark to check that your place is easy to find again.
 6. Resize the browser window, or open the page on a phone, and check that the layout adapts.
 
+### Report what you actually observe
+
+- **On a phone:** enlarge the text and reopen the same passage in full screen. Note the device, browser and whether the same sentence stays visible.
+- **For audio:** check for silence before you press play. Record exactly what happened after play or resume; do not attach your private document.
+- [Open a report in this showcase](https://github.com/Kvnbbg/lecteur-showcase/issues/new) using a public-domain text or a short fictional example if reproduction requires text.
+
 ## Verified
 
 Checked on 15 December 2026:
